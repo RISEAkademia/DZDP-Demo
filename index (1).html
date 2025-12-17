@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-MY">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>星火计划·2026大马旅游年颁奖盛典 - 大众点评</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --dp-orange: #ff6600;
+            --gold: #d4af37;
+            --dark-bg: #1a1a1a;
+        }
+        .bg-orange-dp { background-color: var(--dp-orange); }
+        .text-orange-dp { color: var(--dp-orange); }
+        .gradient-gold {
+            background: linear-gradient(135deg, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .btn-shimmer {
+            background: linear-gradient(90deg, #ff6600, #ff9933, #ff6600);
+            background-size: 200% auto;
+            animation: shimmer 2s linear infinite;
+        }
+        @keyframes shimmer {
+            to { background-position: 200% center; }
+        }
+        .hero-mask {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&q=80&w=1920');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans text-gray-800">
+
+    <header class="fixed w-full z-50 bg-black/80 backdrop-blur-md py-4">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="text-white font-bold text-2xl tracking-tighter">
+                <span class="text-orange-dp">大众点评</span> | 星火计划
+            </div>
+            <a href="#booking" class="bg-orange-dp text-white px-5 py-2 rounded-full font-bold text-sm hover:scale-105 transition">立即报名</a>
+        </div>
+    </header>
+
+    <section class="hero-mask h-screen flex items-center justify-center text-center text-white px-6">
+        <div class="max-w-4xl pt-20">
+            <div class="inline-block border border-gold px-4 py-1 rounded-full mb-6 text-gold font-semibold tracking-widest text-sm">
+                2026 马来西亚旅游年 · 官方招募
+            </div>
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-6 leading-tight">
+                抢占中国游客流量 <br>
+                <span class="gradient-gold text-5xl md:text-7xl">赢在2026颁奖盛典</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-300 mb-10 max-w-2xl mx-auto">
+                与旅游局官员同台，入驻大众点评口碑榜。1月20日吉隆坡，让您的品牌成为中国游客的首选。
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#booking" class="btn-shimmer text-white px-10 py-4 rounded-xl text-xl font-bold shadow-2xl transition-all">
+                    锁定颁奖礼席位
+                </a>
+                <a href="#agenda" class="bg-white/10 backdrop-blur hover:bg-white/20 px-10 py-4 rounded-xl text-xl font-bold transition">
+                    查看活动流程
+                </a>
+            </div>
+            <p class="mt-6 text-sm text-gray-400"><i class="fas fa-clock mr-2 text-orange-dp"></i> 剩余席位不多，请抓紧预约</p>
+        </div>
+    </section>
+
+    <section class="py-20 container mx-auto px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">为什么您必须参加这场盛典？</h2>
+            <div class="w-20 h-1 bg-orange-dp mx-auto"></div>
+        </div>
+        <div class="grid md:grid-cols-4 gap-8">
+            <div class="bg-white p-8 rounded-2xl shadow-lg border-b-4 border-orange-dp hover:-translate-y-2 transition">
+                <div class="text-4xl text-orange-dp mb-4"><i class="fas fa-award"></i></div>
+                <h3 class="font-bold text-xl mb-2">权威授勋</h3>
+                <p class="text-gray-600">现场颁发点评官方证书，提升店铺公信力。</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-lg border-b-4 border-orange-dp hover:-translate-y-2 transition">
+                <div class="text-4xl text-orange-dp mb-4"><i class="fas fa-users-viewfinder"></i></div>
+                <h3 class="font-bold text-xl mb-2">流量曝光</h3>
+                <p class="text-gray-600">解锁中国游客搜索入口，优先展示在必吃榜单。</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-lg border-b-4 border-orange-dp hover:-translate-y-2 transition">
+                <div class="text-4xl text-orange-dp mb-4"><i class="fas fa-graduation-cap"></i></div>
+                <h3 class="font-bold text-xl mb-2">实操干货</h3>
+                <p class="text-gray-600">崛起商学院独家课程，教您玩转社交媒体营销。</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-lg border-b-4 border-orange-dp hover:-translate-y-2 transition">
+                <div class="text-4xl text-orange-dp mb-4"><i class="fas fa-handshake"></i></div>
+                <h3 class="font-bold text-xl mb-2">官方对接</h3>
+                <p class="text-gray-600">与旅游局官员及行业大咖近距离沟通商机。</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="py-20 bg-gray-900 text-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">选择您的参与席位</h2>
+                <p class="text-gray-400">所有席位均包含现场精美下午茶及 500元 广告抵用券</p>
+            </div>
+            <div class="flex flex-col md:flex-row justify-center gap-8 max-w-5xl mx-auto">
+                <div class="flex-1 bg-white/5 border border-white/10 p-8 rounded-3xl relative overflow-hidden">
+                    <h3 class="text-2xl font-bold mb-4">VIP 观察员席</h3>
+                    <div class="text-4xl font-bold mb-6 text-orange-dp">RM 1XX <span class="text-sm font-normal text-gray-400">/ 人</span></div>
+                    <ul class="space-y-4 mb-10 text-gray-300">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> 现场标准座位席</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> 数字化营销白皮书</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> 500元 点评投放抵用券</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> 行业交流下午茶</li>
+                    </ul>
+                    <button class="w-full border border-orange-dp text-orange-dp py-4 rounded-xl font-bold hover:bg-orange-dp hover:text-white transition">立即预订</button>
+                </div>
+                <div class="flex-1 bg-white p-1 rounded-3xl shadow-[0_0_40px_rgba(255,102,0,0.3)] relative scale-105">
+                    <div class="bg-gray-900 p-8 rounded-[1.4rem]">
+                        <div class="absolute top-0 right-10 bg-orange-dp text-white px-4 py-1 rounded-b-lg font-bold text-xs uppercase tracking-widest">推荐</div>
+                        <h3 class="text-2xl font-bold mb-4 gradient-gold">VVIP 领航奖席</h3>
+                        <div class="text-4xl font-bold mb-6 text-orange-dp">RM XXX <span class="text-sm font-normal text-gray-400">/ 人</span></div>
+                        <ul class="space-y-4 mb-10 text-gray-300">
+                            <li><i class="fas fa-star text-gold mr-2"></i> <b>现场上台领奖 & 官方证书</b></li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i> 前排尊享桌位席</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i> 1对1 门店运营深度诊断</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i> 优先入选“2026必吃榜/口碑榜”</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i> 500元 点评投放抵用券</li>
+                        </ul>
+                        <button class="w-full btn-shimmer text-white py-4 rounded-xl font-bold text-lg shadow-xl">抢订颁奖名额</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black text-gray-500 py-12 text-center border-t border-white/5">
+        <div class="container mx-auto px-6">
+            <p class="mb-4">主办方：崛起 | 协办/联办：大众点评 | 支持单位：马来西亚旅游局</p>
+            <p class="text-sm">© 2025 大马旅游年星火计划. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
